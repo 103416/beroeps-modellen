@@ -17,33 +17,42 @@ Het ERD moet overeenkomen met `database/schema.sql`. Vervang het voorbeeld door 
 
 ```mermaid
 erDiagram
-    USERS ||--o{ ORDERS : plaatst
-    ORDERS ||--|{ ORDER_ITEMS : bevat
-    DISHES ||--o{ ORDER_ITEMS : "zit in"
+    Model {
+        int id PK
+        int Docent_id FK
 
-    USERS {
-        int id PK
-        string email
-        string password_hash
-        string role
+        varchar(50) naam
+        varchar(100) wachtwoord
+
+        int studentnummer
+        varchar(50) foto_naam
+        text beschrijving
+        text filter
+
+        varchar(8) rol
+
+        boolean goedgekeurd
+        boolean beschikbaar
     }
-    ORDERS {
+    Docent {
         int id PK
-        int user_id FK
-        string status
-        datetime created_at
+        varchar(50) naam
+        varchar(100) wachtwoord
+
+        varchar(8) rol
     }
-    ORDER_ITEMS {
+    Fotograaf{
         int id PK
-        int order_id FK
-        int dish_id FK
-        int quantity
+        varchar(50) naam
+        varchar(100) wachtwoord
+
+        varchar(8) rol
     }
-    DISHES {
-        int id PK
-        string name
-        decimal price
-    }
+
+
+
+    Docent ||--o{ Model : "docent van de model"
+    Fotograaf ||--o{ Model : "Fotograaf"
 ```
 
 ### Toelichting op de keuzes
