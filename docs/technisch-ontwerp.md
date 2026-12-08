@@ -17,42 +17,45 @@ Het ERD moet overeenkomen met `database/schema.sql`. Vervang het voorbeeld door 
 
 ```mermaid
 erDiagram
-    Model {
+    model {
         int id PK
-        int Docent_id FK
+        int docent_id FK
 
         varchar(50) naam
         varchar(100) wachtwoord
 
-        int studentnummer
+        int studentnummer uk
         varchar(50) foto_naam
         text beschrijving
         text filter
 
-        varchar(8) rol
+        varchar(9) rol
 
         boolean goedgekeurd
         boolean beschikbaar
     }
-    Docent {
+    docent {
         int id PK
         varchar(50) naam
         varchar(100) wachtwoord
+        varchar(100) email uk
 
-        varchar(8) rol
+
+        varchar(9) rol
     }
-    Fotograaf{
+    fotograaf{
         int id PK
         varchar(50) naam
         varchar(100) wachtwoord
+        varchar(100) email uk
+        varchar(50) bedrijf
 
-        varchar(8) rol
+        varchar(9) rol
     }
 
 
 
-    Docent ||--o{ Model : "docent van de model"
-    Fotograaf ||--o{ Model : "Fotograaf"
+    docent ||--o{ model : "docent van het model"
 ```
 
 ### Toelichting op de keuzes
