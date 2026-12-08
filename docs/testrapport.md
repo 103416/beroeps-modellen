@@ -26,13 +26,13 @@ en altijd op een **telefoon**.
 ## Testronde 1: Figma-prototype
 
 **Datum:** 1-12-26
-**Afgenomen door:** Ruben, Sven
+**Afgenomen door:** Maxim, Sven
 
 ### Proefpersonen
 
 | # | Leeftijd / achtergrond | Apparaat | Extern? |
 | --- |------------------------|----------|---------|
-| P1 | 17  Nederlands         | telefoon | nee     |
+| P1 | 17  Nederlands         | telefoon | ja     |
 | P2 | 17 Nederlands          |  telefoon        | ja      |
 
 ### Resultaten per scenario
