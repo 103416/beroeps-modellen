@@ -70,28 +70,21 @@ src/
   config/database.php
 ```
 
-<!-- Vul aan met jullie eigen pagina's, classes en endpoints. -->
+## 4. Rollen en rechten
 
-## 4. Routes en endpoints
+| Rol       | Mag                               | Mag niet                       |
+|-----------|-----------------------------------|--------------------------------|
+| leraar    | qr code maken, modelen goedkeuren |                                |
+| model     | aanmelden als model               | qrcode maken, model goedkeuren |
+| fotograaf | vragen naar modellen              | aanmelden als model , qr code maken, modelen goedkeuren          |
 
-| Pad | Methode | Doel | Rol / toegang | Eis |
-| --- | --- | --- | --- | --- |
-| `/index.php` | GET | Startpagina | publiek | E1 |
-|  |  |  |  |  |
-
-## 5. Rollen en rechten
-
-| Rol | Mag | Mag niet |
-| --- | --- | --- |
-|  |  |  |
-
-## 6. Goedgekeurde scope-afwijkingen
+## 5. Goedgekeurde scope-afwijkingen
 
 | Datum | Afwijking van het projectplan | Reden | Goedgekeurd door |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## 7. Wijzigingslog
+## 6. Wijzigingslog
 
 | Datum | Wijziging | PR |
 | --- | --- | --- |
