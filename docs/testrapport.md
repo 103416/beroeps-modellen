@@ -20,31 +20,29 @@ en altijd op een **telefoon**.
 | --- | --- | --- |
 | T1 | "Scan de QR-code en meld je aan als model." | E |
 | T2 | "Zoek een model met krullen en stuur een verzoek." | E |
-| T3 |  | E |
-| T4 |  | E |
-| T5 |  | E |
 
 ---
 
 ## Testronde 1: Figma-prototype
 
 **Datum:** 1-12-26
-**Afgenomen door:** Ruben
+**Afgenomen door:** Ruben, Sven
 
 ### Proefpersonen
 
 | # | Leeftijd / achtergrond | Apparaat | Extern? |
 | --- |------------------------|----------|---------|
 | P1 | 17  Nederlands         | telefoon | nee     |
-| P2 |                        |          | ja      |
-| P3 |                        |          | ja      |
+| P2 | 17 Nederlands          |  telefoon        | ja      |
 
 ### Resultaten per scenario
 
-| Scenario | Geslaagd? (P1/P2/P3) | Tijd      | Observaties (letterlijke quotes)   |
-|----------|----------------------|-----------|------------------------------------|
-| T1       | JA                   | te  vroeg | 'kan niks bewerken'                |
-| T2       | JA                   | te  vroeg | 'dit is letterlijk net als tinder' |
+| Scenario | Geslaagd? (P1/P2) | Tijd      | Observaties (letterlijke quotes)            |
+|----------|-------------------|-----------|---------------------------------------------|
+| T1  p1   | JA                | te  vroeg | 'kan niks bewerken'                         |
+| T2  p1   | JA                | te  vroeg | 'dit is letterlijk net als tinder'          |
+| T1  p2   | JA                | te  vroeg | 'ik wil niet een profielfoto moeten geven'  |
+| T2  p2   | JA                | te  vroeg | 'ik wil weten of ik een mail heb verstuurd' |
 
 ### Bevindingen en vervolgacties
 
@@ -54,8 +52,8 @@ en altijd op een **telefoon**.
 | T2        | laag              | kreeg flashbacks van tinder     | figma                 |
 
 ### Conclusie en gemaakte keuzes
-- makkelijk
-<!-- Welke eisen (E-codes) zijn aangepast of aangescherpt op basis van deze ronde? -->
+- makkelijk design en spreekt erg voor zich
+-  Onze test moet werken
 
 ---
 
